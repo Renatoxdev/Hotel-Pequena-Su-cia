@@ -1,0 +1,23 @@
+// Badge leve
+.badge-kurbits {
+  display: inline-block;
+  padding: .25rem .6rem;
+  border: 1px solid rgba(0,0,0,.08);
+  border-radius: 999px;
+  background-color: rgba($swedish-gold, .15);
+}
+
+// Botão tema
+.btn-royal {
+  background: $primary;
+  color: #fff;
+  border-color: $primary;
+  &:hover { background: $brand-green; border-color: $brand-green; color: #fff; }
+}
+
+// Cartões com linha sutil
+.card-vintage { border: 1px solid rgba(0,0,0,.08); }
+.card-vintage .card-header { background-color: rgba($swedish-gold, .08); }
+
+// Rodapé: filete sólido
+.footer-flag { background-color: $primary; height: 4px; }

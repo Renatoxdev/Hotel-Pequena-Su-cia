@@ -1,0 +1,8 @@
+// Ajustes pontuais
+#quartos .card-title { letter-spacing: .2px; }
+
+#galeria img { transition: transform .25s ease; }
+#galeria img:hover { transform: scale(1.02); }
+
+// Acessibilidade visual
+:focus-visible { outline: 2px solid rgba($primary,.35); outline-offset: 2px; }

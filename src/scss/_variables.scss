@@ -1,0 +1,33 @@
+// Paleta inspirada no cavalo Dala (Falu Red + motivos folclóricos)
+$dala-red:     #A9342C; // vermelho profundo
+$dala-mustard: #E1B12C; // mostarda/dourado
+$folk-blue:    #1F4E79; // azul tradicional
+$forest-green: #2E7D32; // verde floresta
+$ink:          #0B0F19;
+$cream:        #FBF5E9; // papel/parchment
+
+// Aliases para compatibilidade com o restante
+$swedish-blue: $folk-blue;
+$swedish-gold: $dala-mustard;
+$brand-green:  $forest-green;
+$brand-blue:   $folk-blue;
+
+// Overrides Bootstrap (sem degradês)
+$enable-gradients: false;
+$enable-shadows: true;
+
+$body-bg: #fff;
+$body-color: $ink;
+
+$primary:   $dala-red;
+$secondary: $folk-blue;
+
+$link-color: $primary;
+
+$border-radius: .75rem;
+$btn-border-radius: .5rem;
+$card-border-radius: .75rem;
+$input-border-radius: .5rem;
+
+$font-family-sans-serif: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, Arial, sans-serif;
+$headings-font-family: 'Lora', Georgia, 'Times New Roman', serif;

@@ -1,0 +1,15 @@
+body {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.heading-serif { font-family: $headings-font-family; }
+
+.img-cover { width: 100%; height: 100%; object-fit: cover; }
+.photo-tile { border-radius: .75rem; overflow: hidden; }
+
+// Links com leve troca de cor
+.link-flag {
+  color: $primary;
+  &:hover { color: $brand-green; }
+}

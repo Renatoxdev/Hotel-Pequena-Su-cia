@@ -1,0 +1,16 @@
+// HERO limpo (sem gradiente): foto + overlay sólido
+.hero-wallpaper { position: relative; overflow: hidden; background: none; }
+.hero-media { position: absolute; inset: 0; z-index: 0; }
+.hero-media img { @extend .img-cover; filter: brightness(.6); }
+.hero-overlay { position: absolute; inset: 0; background: rgba(0,0,0,.35); z-index: 1; }
+.hero-wallpaper .container { position: relative; z-index: 2; }
+
+// Filete superior simples
+.ornament { background-color: $swedish-gold; height: 8px; opacity: .75; }
+
+// Seções utilitárias
+.bg-cream { background: $cream; }
+.shadow-soft { @include shadow-soft(); }
+
+// Navbar
+.brand-logo { height: 28px; width: auto; }

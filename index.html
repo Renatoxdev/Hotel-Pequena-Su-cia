@@ -1,0 +1,432 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="description" content="Hotel Pequena Suécia — Nosso luxo é outro!" />
+    <title>Hotel Pequena Suécia</title>
+
+    <!-- CSS compilado (Passo 5) -->
+    <link rel="stylesheet" href="dist/css/style.css" />
+
+    <!-- Fontes -->
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lora:wght@400;600;700&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  </head>
+
+  <body>
+    <!-- Navbar -->
+    <nav class="navbar navbar-expand-lg bg-body-tertiary sticky-top shadow-sm" aria-label="Navegação">
+      <div class="container">
+        <a class="navbar-brand d-flex align-items-center gap-2" href="#home">
+          <img src="https://static.wixstatic.com/media/8f3e57_4d12c056e0674d77aecd2e2551c26440~mv2.png/v1/crop/x_13,y_0,w_629,h_476/fill/w_49,h_37,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/Asset%203LOGO%20PEQUENA%20SUECIA3.png" alt="Hotel Pequena Suécia" class="brand-logo" height="28" decoding="async" fetchpriority="high">
+          <span class="fw-bold">Hotel Pequena Suécia</span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Alternar navegação">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="mainNav">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link" href="#beneficios">Vantagens</a></li>
+            <li class="nav-item"><a class="nav-link" href="#estilo">Estilo & Natureza</a></li>
+            <li class="nav-item"><a class="nav-link" href="#quartos">Quartos</a></li>
+            <li class="nav-item"><a class="nav-link" href="#depoimentos">Depoimentos</a></li>
+            <li class="nav-item"><a class="nav-link" href="#faq">FAQ</a></li>
+          </ul>
+          <div class="ms-lg-3">
+            <a class="btn btn-royal" href="#reserva">Reservar</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Hero limpo (foto + overlay sólido) -->
+    <header id="home" class="hero-wallpaper text-light position-relative">
+      <div class="hero-media">
+        <img src="https://placehold.co/1600x900?text=Banner+Principal+—+Fachada+ou+Paisagem" alt="Banner principal do hotel (substituir por foto real)">
+      </div>
+      <div class="hero-overlay"></div>
+      <div class="ornament"></div>
+      <div class="container py-5 py-lg-5">
+        <div class="row align-items-center py-4">
+          <div class="col-lg-8 mx-auto text-center">
+            <span class="badge-kurbits mb-3">Charme nórdico • Calor brasileiro</span>
+            <h1 class="display-4 heading-serif fw-bold mb-3">O nosso luxo é outro!</h1>
+            <p class="lead mb-4">Hospedagem aconchegante inspirada no século XIX, com o sabor e a alegria do Brasil. Conexão íntima com a natureza sem perder o conforto tradicional.</p>
+            <div class="d-flex gap-3 justify-content-center flex-wrap">
+              <a href="#reserva" class="btn btn-royal btn-lg shadow-soft">Reservar agora</a>
+              <a href="#quartos" class="btn btn-outline-light btn-lg">Ver tipos de quarto</a>
+            </div>
+            <div class="mt-4 small text-white-50">Cancelamento flexível • Melhor preço no site • Wi-Fi rápido</div>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Benefícios -->
+    <section id="beneficios" class="py-5 bg-cream">
+      <div class="container">
+        <div class="row g-4 row-cols-1 row-cols-sm-2 row-cols-lg-4">
+          <div class="col">
+            <div class="card card-vintage h-100 shadow-sm">
+              <div class="card-header heading-serif fw-semibold">Café artesanal</div>
+              <div class="card-body">
+                <p class="mb-0">Pães, geleias e delícias com toque nórdico e ingredientes brasileiros.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card card-vintage h-100 shadow-sm">
+              <div class="card-header heading-serif fw-semibold">Conforto & Wi-Fi</div>
+              <div class="card-body">
+                <p class="mb-0">Quartos silenciosos, roupa de cama macia e internet rápida.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card card-vintage h-100 shadow-sm">
+              <div class="card-header heading-serif fw-semibold">Natureza por perto</div>
+              <div class="card-body">
+                <p class="mb-0">Trilhas e cachoeiras próximas — ar puro e paisagens serranas.</p>
+              </div>
+            </div>
+          </div>
+          <div class="col">
+            <div class="card card-vintage h-100 shadow-sm">
+              <div class="card-header heading-serif fw-semibold">Estadia fácil</div>
+              <div class="card-body">
+                <p class="mb-0">Check-in ágil, estacionamento e cancelamento flexível.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Estilo & Natureza (slots de imagem) -->
+    <section id="estilo" class="py-5">
+      <div class="container">
+        <div class="row align-items-center g-4 mb-4">
+          <div class="col-lg-6">
+            <div class="ratio ratio-4x3 photo-tile shadow-soft">
+              <img class="img-cover" src="https://placehold.co/1280x960?text=Quarto+—+Roupa+de+Cama" alt="Imagem de quarto (substituir por foto real)">
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <h2 class="heading-serif fw-bold">Conforto clássico</h2>
+            <p class="mb-3">Ambientes luminosos, roupa de cama macia e detalhes artesanais que remetem ao século XIX — sem abrir mão da praticidade atual.</p>
+            <ul class="mb-4">
+              <li>Iluminação natural e silêncio</li>
+              <li>Enxoval de alta qualidade</li>
+              <li>Espaços pensados para descansar</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="row align-items-center g-4 flex-lg-row-reverse">
+          <div class="col-lg-6">
+            <div class="ratio ratio-4x3 photo-tile shadow-soft">
+              <img class="img-cover" src="https://placehold.co/1280x960?text=Natureza+—+Jardins+e+Trilhas" alt="Imagem da natureza ao redor (substituir por foto real)">
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <h2 class="heading-serif fw-bold">Natureza por perto</h2>
+            <p class="mb-3">Estamos próximos de trilhas, cachoeiras e mirantes. Respire o ar da serra e volte leve depois de um dia ao ar livre.</p>
+            <ul class="mb-0">
+              <li>Acesso fácil a passeios</li>
+              <li>Jardins e áreas verdes no entorno</li>
+              <li>Experiências ao nascer e pôr do sol</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quartos -->
+    <section id="quartos" class="py-5">
+      <div class="container">
+        <div class="row align-items-end mb-4">
+          <div class="col-lg-8">
+            <h2 class="heading-serif fw-bold">Quartos</h2>
+            <p class="text-body-secondary">Cinco opções — do aconchego a dois ao charme de um chalé luxuoso.</p>
+          </div>
+        </div>
+
+        <div class="row row-cols-1 row-cols-sm-2 row-cols-lg-3 row-cols-xl-5 g-4">
+          <!-- Casal -->
+          <div class="col">
+            <div class="card h-100 shadow-sm">
+              <img class="card-img-top" src="https://placehold.co/960x720?text=Casal+4x3" alt="Quarto Casal (substituir por foto real)">
+              <div class="card-body">
+                <h5 class="card-title heading-serif">Casal</h5>
+                <p class="card-text small mb-2">Aconchego a dois, enxoval macio e iluminação natural.</p>
+                <a class="link-flag" href="#reserva">Ver disponibilidade</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Família -->
+          <div class="col">
+            <div class="card h-100 shadow-sm">
+              <img class="card-img-top" src="https://placehold.co/960x720?text=Familia+4x3" alt="Quarto Família (substituir por foto real)">
+              <div class="card-body">
+                <h5 class="card-title heading-serif">Família</h5>
+                <p class="card-text small mb-2">Espaço para todos, opções de camas flexíveis e praticidade.</p>
+                <a class="link-flag" href="#reserva">Ver disponibilidade</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Varanda -->
+          <div class="col">
+            <div class="card h-100 shadow-sm">
+              <img class="card-img-top" src="https://placehold.co/960x720?text=Varanda+4x3" alt="Quarto com Varanda (substituir por foto real)">
+              <div class="card-body">
+                <h5 class="card-title heading-serif">Com Varanda</h5>
+                <p class="card-text small mb-2">Varanda privativa com vista de jardim e área verde.</p>
+                <a class="link-flag" href="#reserva">Ver disponibilidade</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Chalé Romântico -->
+          <div class="col">
+            <div class="card h-100 shadow-sm">
+              <img class="card-img-top" src="https://placehold.co/960x720?text=Chale+Romantico+4x3" alt="Chalé Romântico (substituir por foto real)">
+              <div class="card-body">
+                <h5 class="card-title heading-serif">Chalé Romântico</h5>
+                <p class="card-text small mb-2">Ambiente intimista, luz aconchegante e detalhes artesanais.</p>
+                <a class="link-flag" href="#reserva">Ver disponibilidade</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Chalé do Príncipe -->
+          <div class="col">
+            <div class="card h-100 shadow-sm border-2">
+              <img class="card-img-top" src="https://placehold.co/960x720?text=Chale+do+Principe+4x3" alt="Chalé do Príncipe (substituir por foto real)">
+              <div class="card-body">
+                <div class="d-flex justify-content-between align-items-center mb-1">
+                  <h5 class="card-title heading-serif mb-0">Chalé do Príncipe</h5>
+                  <span class="badge-kurbits">Luxo</span>
+                </div>
+                <p class="card-text small mb-2">Nosso chalé mais exclusivo — conforto, privacidade e elegância.</p>
+                <a class="link-flag" href="#reserva">Ver disponibilidade</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Galeria (mosaico) -->
+    <section id="galeria" class="py-5 bg-cream">
+      <div class="container">
+        <div class="row mb-4">
+          <div class="col-lg-8">
+            <h2 class="heading-serif fw-bold">Estética do Hotel</h2>
+            <p class="text-body-secondary">Substitua os placeholders pelas suas fotos: externas, lobby, café da manhã e detalhes.</p>
+          </div>
+        </div>
+        <div class="row g-3">
+          <div class="col-6 col-lg-4">
+            <div class="ratio ratio-4x3 photo-tile shadow-soft">
+              <img class="img-cover" src="https://placehold.co/1200x900?text=Fachada+4x3" alt="Fachada do hotel (substituir)">
+            </div>
+          </div>
+          <div class="col-6 col-lg-4">
+            <div class="ratio ratio-1x1 photo-tile shadow-soft">
+              <img class="img-cover" src="https://placehold.co/1000x1000?text=Detalhe+1x1" alt="Detalhe artesanal (substituir)">
+            </div>
+          </div>
+          <div class="col-12 col-lg-4">
+            <div class="ratio ratio-16x9 photo-tile shadow-soft">
+              <img class="img-cover" src="https://placehold.co/1600x900?text=Cafe+da+manha+16x9" alt="Café da manhã (substituir)">
+            </div>
+          </div>
+          <div class="col-6 col-lg-4">
+            <div class="ratio ratio-4x3 photo-tile shadow-soft">
+              <img class="img-cover" src="https://placehold.co/1200x900?text=Jardins+4x3" alt="Jardins e áreas verdes (substituir)">
+            </div>
+          </div>
+          <div class="col-6 col-lg-4">
+            <div class="ratio ratio-4x3 photo-tile shadow-soft">
+              <img class="img-cover" src="https://placehold.co/1200x900?text=Lobby+4x3" alt="Lobby/recepção (substituir)">
+            </div>
+          </div>
+          <div class="col-12 col-lg-4">
+            <div class="ratio ratio-1x1 photo-tile shadow-soft">
+              <img class="img-cover" src="https://placehold.co/1000x1000?text=Pormenor+1x1" alt="Pormenor decorativo (substituir)">
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Depoimentos -->
+    <section id="depoimentos" class="py-5">
+      <div class="container">
+        <div class="row mb-4">
+          <div class="col-lg-8">
+            <h2 class="heading-serif fw-bold">Depoimentos</h2>
+            <p class="text-body-secondary">Quem já passou por aqui conta como foi a experiência.</p>
+          </div>
+        </div>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+              <div class="card-body">
+                <p class="mb-3">“Café da manhã caprichado e equipe muito atenciosa. A decoração traz uma paz incrível.”</p>
+                <div class="small text-body-secondary">— Camila • RJ</div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+              <div class="card-body">
+                <p class="mb-3">“Quarto confortável, silencioso e com ótima iluminação natural. Voltaremos!”</p>
+                <div class="small text-body-secondary">— Marcelo • SP</div>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card h-100 shadow-sm">
+              <div class="card-body">
+                <p class="mb-3">“Localização perfeita para explorar as trilhas. O toque sueco é um charme.”</p>
+                <div class="small text-body-secondary">— Helena • MG</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Reserva -->
+    <section id="reserva" class="py-5">
+      <div class="container">
+        <div class="row justify-content-center">
+          <div class="col-lg-8">
+            <div class="card shadow-soft">
+              <div class="card-body p-4 p-lg-5">
+                <h3 class="heading-serif fw-bold mb-2">Garanta sua estadia</h3>
+                <p class="text-body-secondary mb-4">Melhor preço aqui no site • Café da manhã incluso • Cancelamento flexível</p>
+                <form class="row g-3">
+                  <div class="col-md-6">
+                    <label for="nome" class="form-label">Nome</label>
+                    <input type="text" id="nome" class="form-control" placeholder="Seu nome" required>
+                  </div>
+                  <div class="col-md-3">
+                    <label for="checkin" class="form-label">Check-in</label>
+                    <input type="date" id="checkin" class="form-control" required>
+                  </div>
+                  <div class="col-md-3">
+                    <label for="checkout" class="form-label">Check-out</label>
+                    <input type="date" id="checkout" class="form-control" required>
+                  </div>
+                  <div class="col-md-4">
+                    <label for="hospedes" class="form-label">Hóspedes</label>
+                    <select id="hospedes" class="form-select">
+                      <option>1</option>
+                      <option>2</option>
+                      <option>3</option>
+                      <option>4+</option>
+                    </select>
+                  </div>
+                  <div class="col-md-8">
+                    <label for="contatoWhats" class="form-label">Contato (WhatsApp)</label>
+                    <input type="tel" id="contatoWhats" class="form-control" placeholder="(DDD) 99999-9999" required>
+                  </div>
+                  <div class="col-12">
+                    <label for="mensagem" class="form-label">Mensagem (opcional)</label>
+                    <textarea id="mensagem" class="form-control" rows="3" placeholder="Alguma preferência? Horário de chegada, tipo de quarto..."></textarea>
+                  </div>
+                  <div class="col-12 d-flex flex-wrap gap-2">
+                    <button class="btn btn-royal" type="submit">Pedir disponibilidade</button>
+                    <a class="btn btn-outline-secondary" href="#faq">Dúvidas frequentes</a>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contato / Localização -->
+    <section id="contato" class="py-5 bg-cream">
+      <div class="container">
+        <div class="row g-4">
+          <div class="col-lg-6">
+            <h3 class="heading-serif fw-bold">Contato</h3>
+            <ul class="list-unstyled mb-4">
+              <li><strong>E-mail:</strong> <a class="link-flag" href="mailto:contato@pequenasuecia.com">contato@pequenasuecia.com</a></li>
+              <li><strong>WhatsApp:</strong> <a class="link-flag" href="https://wa.me/5500000000000" target="_blank" rel="noopener">(00) 00000-0000</a></li>
+              <li><strong>Endereço:</strong> Rua das Araucárias, 123 — Itatiaia/RJ</li>
+            </ul>
+            <p class="text-body-secondary">Siga nas redes: <a class="link-flag" href="#">Instagram</a> · <a class="link-flag" href="#">Facebook</a></p>
+          </div>
+          <div class="col-lg-6">
+            <div class="ratio ratio-16x9 shadow-soft rounded-3 overflow-hidden">
+              <iframe title="Mapa" src="https://www.openstreetmap.org/export/embed.html?bbox=-43.0%2C-23.0%2C-44.0%2C-22.0&layer=mapnik" loading="lazy"></iframe>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Rodapé -->
+    <footer class="border-top py-4">
+      <div class="footer-flag"></div>
+      <div class="container small pt-3">
+        <div class="d-flex flex-column flex-md-row align-items-center justify-content-between gap-3">
+          <p class="mb-0">© <span id="year"></span> Hotel Pequena Suécia. Todos os direitos reservados.</p>
+          <nav class="nav nav-underline small">
+            <a class="nav-link link-flag" href="#quartos">Quartos</a>
+            <a class="nav-link link-flag" href="#estilo">Estilo & Natureza</a>
+            <a class="nav-link link-flag" href="#contato">Contato</a>
+          </nav>
+        </div>
+      </div>
+    </footer>
+
+    <!-- FAQ -->
+    <section id="faq" class="py-5">
+      <div class="container">
+        <div class="row mb-4">
+          <div class="col-lg-8">
+            <h2 class="heading-serif fw-bold">Perguntas frequentes</h2>
+            <p class="text-body-secondary">Algumas respostas rápidas antes de reservar.</p>
+          </div>
+        </div>
+        <div class="accordion accordion-flush" id="faqAccordion">
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="q1"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#a1">O café da manhã está incluso?</button></h2>
+            <div id="a1" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">Sim, sempre incluso, com opções artesanais e frutas frescas.</div></div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="q2"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#a2">Há estacionamento no local?</button></h2>
+            <div id="a2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">Sim, oferecemos vagas para hóspedes, sujeitas à disponibilidade.</div></div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="q3"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#a3">Política de cancelamento</button></h2>
+            <div id="a3" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">Cancelamento flexível — os prazos variam conforme a data e a tarifa.</div></div>
+          </div>
+          <div class="accordion-item">
+            <h2 class="accordion-header" id="q4"><button class="accordion-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#a4">Posso trabalhar do hotel?</button></h2>
+            <div id="a4" class="accordion-collapse collapse" data-bs-parent="#faqAccordion"><div class="accordion-body">Sim! Wi-Fi rápido e ambientes tranquilos para home office.</div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- JS Bootstrap (Passo 5) -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" defer></script>
+    <script>
+      // Ano dinâmico
+      document.addEventListener('DOMContentLoaded', () => {
+        const y = document.getElementById('year');
+        if (y) y.textContent = new Date().getFullYear();
+      });
+    </script>
+  </body>
+</html>

@@ -1,0 +1,4 @@
+// Sombra suave reutilizável
+@mixin shadow-soft($blur: 30px, $alpha: .08) {
+  box-shadow: 0 10px $blur rgba(0,0,0,$alpha);
+}
